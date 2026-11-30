@@ -1,2 +1,1 @@
-# -
-Real-time Indian Currency Note Detection web app built with Python, TensorFlow/Keras CNN, OpenCV, and Streamlit. Identifies Rupee denominations (including spoilt notes) from uploads or webcam and speaks the result aloud automatically.
+Real-time parking lot occupancy detection using a custom-trained YOLO26s model. Trained on 2,680+ images to classify occupied (car) and vacant (free) spaces, achieving 92.2% mAP@50 and 4.9ms inference speed per frame for automated smart-parking monitoring.
